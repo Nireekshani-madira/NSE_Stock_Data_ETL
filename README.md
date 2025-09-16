@@ -53,7 +53,7 @@ How to Run:
 
 Learning Outcomes:
       -Built an end-to-end ETL pipeline for financial data.
-      -Hands-on experience with Python data libraries (pandas, numpy).
+      -Hands-on experience with Python data libraries (pandas, numpy). 
       -Database integration using SQLite.
       -Automated data cleaning and visualization.
       -Learned to analyze stock trends and volatility.
